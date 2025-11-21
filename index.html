@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="João Cândido - O Almirante Negro. Atividade do Dia da Consciência Negra."
+    />
+    <title>João Cândido | O Almirante Negro</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              navy: {
+                900: "#0a192f",
+                800: "#112240",
+                700: "#233554",
+              },
+              gold: {
+                500: "#d4af37",
+                400: "#eec044",
+              },
+              paper: "#f4f4f9",
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              serif: ["Playfair Display", "serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* Efeito de Fade In simples */
+      .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+      }
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Estilo para imagens placeholder */
+      .img-placeholder {
+        background-color: #cbd5e1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #64748b;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-paper text-gray-800 antialiased selection:bg-gold-500 selection:text-white"
+  >
+    <!-- Navbar -->
+    <nav
+      class="fixed w-full z-50 bg-navy-900/95 backdrop-blur text-white shadow-lg border-b border-navy-700"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between"
+      >
+        <div class="font-serif text-xl font-bold tracking-wide text-gold-500">
+          João<span class="text-white"> Candido</span>
+        </div>
+        <ul class="hidden md:flex space-x-8 text-sm font-medium opacity-90">
+          <li>
+            <a href="#sobre" class="hover:text-gold-500 transition-colors"
+              >Histórico</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contribuicao"
+              class="hover:text-gold-500 transition-colors"
+              >Legado</a
+            >
+          </li>
+          <li>
+            <a href="#galeria" class="hover:text-gold-500 transition-colors"
+              >Galeria</a
+            >
+          </li>
+          <li>
+            <a href="#fontes" class="hover:text-gold-500 transition-colors"
+              >Fontes</a
+            >
+          </li>
+        </ul>
+        <!-- Menu Mobile Icon (Visual only) -->
+        <button class="md:hidden text-white">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header
+      class="relative h-screen flex items-center justify-center bg-navy-900 text-white overflow-hidden"
+    >
+      <!-- Decorative Background Elements -->
+      <div
+        class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"
+      ></div>
+      <div
+        class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-paper to-transparent"
+      ></div>
+
+      <div class="relative z-10 text-center px-4 max-w-4xl fade-in">
+        <div
+          class="inline-block px-3 py-1 mb-4 border border-gold-500 rounded-full text-gold-500 text-xs tracking-widest uppercase font-bold"
+        >
+          Dia da Consciência Negra
+        </div>
+        <h1
+          class="font-serif text-5xl md:text-7xl font-bold mb-6 leading-tight"
+        >
+          João Cândido
+        </h1>
+        <p
+          class="text-xl md:text-2xl text-gray-300 font-light max-w-2xl mx-auto mb-8"
+        >
+          O Almirante Negro: Liderança, coragem e a luta histórica pela
+          dignidade na Revolta da Chibata.
+        </p>
+        <div class="flex justify-center gap-4">
+          <a
+            href="#sobre"
+            class="bg-gold-500 text-navy-900 px-8 py-3 rounded-md font-bold hover:bg-gold-400 transition-colors shadow-lg"
+          >
+            Conhecer História
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Seção: Breve Histórico -->
+    <section id="sobre" class="py-20 px-6 max-w-5xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="order-2 md:order-1 fade-in">
+          <h2
+            class="font-serif text-4xl text-navy-900 mb-6 relative inline-block"
+          >
+            Quem foi
+            <span class="absolute bottom-1 left-0 w-1/2 h-1 bg-gold-500"></span>
+          </h2>
+          <p class="text-lg leading-relaxed text-gray-700 mb-4 text-justify">
+            João Cândido Felisberto (1880-1969), conhecido como o
+            <strong>Almirante Negro</strong>, nasceu no Rio Grande do Sul, filho
+            de ex-escravizados. Ingressou na Marinha aos 13 anos, onde se
+            deparou com uma estrutura brutal e elitista.
+          </p>
+          <p class="text-lg leading-relaxed text-gray-700 text-justify">
+            Em um Brasil recém-republicano, a Marinha ainda mantinha castigos
+            físicos — como a chibata — aplicados majoritariamente a marinheiros
+            negros. Cândido, influenciado por suas viagens internacionais e
+            ideais de justiça, liderou a
+            <strong>Revolta da Chibata em 1910</strong>, um levante histórico
+            contra os maus-tratos e pela dignidade humana.
+          </p>
+        </div>
+        <div class="order-1 md:order-2 relative fade-in">
+          <!-- Espaço para foto de perfil -->
+          <div
+            class="w-full aspect-[3/4] bg-navy-800 rounded-lg shadow-2xl overflow-hidden relative group"
+          >
+            <!-- Placeholder Image -->
+            <img
+              src="./assets/retrato.jpg"
+              alt="Retrato de João Cândido"
+              class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500"
+              onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-white\'>Imagem Histórica</div>'"
+            />
+            <div
+              class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent"
+            >
+              <p class="text-white text-sm italic">João Cândido Felisberto</p>
+            </div>
+          </div>
+          <!-- Decorative Border -->
+          <div
+            class="absolute -z-10 top-4 -right-4 w-full h-full border-2 border-gold-500 rounded-lg"
+          ></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção: Contribuição -->
+    <section id="contribuicao" class="py-20 bg-navy-900 text-white">
+      <div class="max-w-4xl mx-auto px-6 text-center mb-12 fade-in">
+        <h2 class="font-serif text-4xl mb-4">Legado e Contribuição</h2>
+        <p class="text-gray-400 text-lg">
+          O impacto de sua luta na cultura e sociedade brasileira.
+        </p>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div
+          class="bg-navy-800 p-8 rounded-xl border border-navy-700 hover:border-gold-500 transition-colors fade-in"
+        >
+          <div
+            class="w-12 h-12 bg-navy-700 rounded-full flex items-center justify-center mb-6 text-gold-500"
+          >
+            <i data-lucide="anchor"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3 font-serif">Fim dos Castigos</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Sua liderança na Revolta da Chibata forçou o governo a abolir
+            oficialmente o uso de castigos físicos na Marinha, um marco
+            fundamental na luta pelos direitos humanos nas Forças Armadas.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="bg-navy-800 p-8 rounded-xl border border-navy-700 hover:border-gold-500 transition-colors fade-in"
+          style="transition-delay: 100ms"
+        >
+          <div
+            class="w-12 h-12 bg-navy-700 rounded-full flex items-center justify-center mb-6 text-gold-500"
+          >
+            <i data-lucide="shield"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3 font-serif">Resistência Negra</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Para a população negra, Cândido é um símbolo de organização e força
+            contra o racismo estrutural pós-abolição, provando que a luta por
+            igualdade exige coragem e união.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="bg-navy-800 p-8 rounded-xl border border-navy-700 hover:border-gold-500 transition-colors fade-in"
+          style="transition-delay: 200ms"
+        >
+          <div
+            class="w-12 h-12 bg-navy-700 rounded-full flex items-center justify-center mb-6 text-gold-500"
+          >
+            <i data-lucide="book-open"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3 font-serif">Memória Nacional</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Sua história inspirou músicas (como "Mestre-Sala dos Mares"), livros
+            e estudos acadêmicos, mantendo viva a discussão sobre as injustiças
+            sociais do Brasil República.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção: Galeria -->
+    <section id="galeria" class="py-20 px-6 max-w-6xl mx-auto">
+      <h2 class="font-serif text-4xl text-navy-900 mb-12 text-center fade-in">
+        Galeria Histórica
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Item 1 -->
+        <div
+          class="group relative overflow-hidden rounded-lg shadow-lg aspect-square cursor-pointer fade-in"
+        >
+          <img
+            src="./assets/retrato-2.jpg"
+            alt="João Cândido Fardado"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 grayscale hover:grayscale-0"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4"
+          >
+            <p class="text-white font-bold text-sm">Líder Fardado</p>
+            <p class="text-gray-300 text-xs">
+              Retrato do período da liderança.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div
+          class="group relative overflow-hidden rounded-lg shadow-lg aspect-square cursor-pointer fade-in"
+        >
+          <img
+            src="./assets/couracado.jpg"
+            alt="Navio Minas Geraes"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 grayscale hover:grayscale-0"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4"
+          >
+            <p class="text-white font-bold text-sm">Couraçado Minas Geraes</p>
+            <p class="text-gray-300 text-xs">
+              Palco central da Revolta da Chibata.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div
+          class="group relative overflow-hidden rounded-lg shadow-lg aspect-square cursor-pointer fade-in"
+        >
+          <img
+            src="./assets/estatua.webp"
+            alt="Estátua João Cândido"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 grayscale hover:grayscale-0"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4"
+          >
+            <p class="text-white font-bold text-sm">Monumento na Praça XV</p>
+            <p class="text-gray-300 text-xs">
+              Homenagem póstuma no Rio de Janeiro.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <a
+          href="https://www.youtube.com/watch?v=lBOg8w9V-FA"
+          target="_blank"
+          class="group relative overflow-hidden rounded-lg shadow-lg aspect-square cursor-pointer fade-in block hover:scale-105 transition-transform duration-300"
+        >
+          <!-- Album Cover Image -->
+          <img
+            src="./assets/musica.png"
+            alt="Álbum Mestre-Sala dos Mares"
+            class="w-full h-full object-cover"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4"
+          >
+            <p class="text-white font-bold text-sm">Mestre-Sala dos Mares</p>
+            <p class="text-gray-300 text-xs">
+              A canção que imortalizou sua luta.
+            </p>
+          </div>
+          <!-- Ícone de play para indicar que é um vídeo -->
+          <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div class="bg-red-600 rounded-full p-3 shadow-lg">
+              <i data-lucide="play" class="w-6 h-6 text-white ml-1"></i>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="mt-8 text-center">
+        <a
+          href="https://www.museudarepublica.museus.gov.br/"
+          target="_blank"
+          class="inline-flex items-center text-navy-700 hover:text-gold-500 font-semibold transition-colors"
+        >
+          Ver acervo completo no Museu da República
+          <i data-lucide="external-link" class="ml-2 w-4 h-4"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Seção: Créditos e Fontes -->
+    <footer id="fontes" class="bg-gray-100 border-t border-gray-200 pt-16 pb-8">
+      <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+        <!-- Fontes -->
+        <div>
+          <h4 class="font-serif text-xl font-bold text-navy-900 mb-4">
+            Fontes de Pesquisa
+          </h4>
+          <ul class="space-y-3 text-sm text-gray-600">
+            <li class="flex items-start">
+              <i
+                data-lucide="check-circle"
+                class="w-4 h-4 text-gold-500 mt-1 mr-2 shrink-0"
+              ></i>
+              <a href="https://brasilescola.uol.com.br/historiab/revolta-chibata.htm" target="_blank" class="hover:text-gold-500 transition-colors">
+                <strong>Brasil Escola:</strong> Revolta da Chibata - contexto histórico e análise.
+              </a>
+            </li>
+            <li class="flex items-start">
+              <i
+                data-lucide="check-circle"
+                class="w-4 h-4 text-gold-500 mt-1 mr-2 shrink-0"
+              ></i>
+              <a href="https://pt.wikipedia.org/wiki/Jo%C3%A3o_C%C3%A2ndido?useskin=vector" target="_blank" class="hover:text-gold-500 transition-colors">
+                <strong>Wikipedia:</strong> João Cândido - biografia completa.
+              </a>
+            </li>
+            <li class="flex items-start">
+              <i
+                data-lucide="check-circle"
+                class="w-4 h-4 text-gold-500 mt-1 mr-2 shrink-0"
+              ></i>
+              <a href="https://www.brasildefato.com.br/colunista/milton-alves/2024/04/29/o-almirante-negro-ainda-assombra-a-marinha-do-brasil/" target="_blank" class="hover:text-gold-500 transition-colors">
+                <strong>Brasil de Fato:</strong> O Almirante Negro ainda assombra a Marinha do Brasil.
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Links Úteis -->
+        <div>
+          <h4 class="font-serif text-xl font-bold text-navy-900 mb-4">
+            Links Recomendados
+          </h4>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <a
+                href="https://www.gov.br/palmares/pt-br/midias/arquivos/artigos-institucionais/artigo-50.pdf"
+                target="_blank"
+                class="flex items-center text-navy-700 hover:text-gold-500 transition-colors"
+              >
+                <i data-lucide="link" class="w-4 h-4 mr-2"></i> Fundação Palmares - Artigo Institucional
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=sXBx3CinVWY"
+                target="_blank"
+                class="flex items-center text-navy-700 hover:text-gold-500 transition-colors"
+              >
+                <i data-lucide="link" class="w-4 h-4 mr-2"></i> Documentário
+                Canal Futura
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div
+        class="max-w-5xl mx-auto px-6 mt-16 pt-8 border-t border-gray-200 text-center text-gray-400 text-xs"
+      >
+        <p>
+          &copy; 2025 Projeto Dia da Consciência Negra. Imagens utilizadas para
+          fins educacionais.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // Inicializa ícones
+      lucide.createIcons();
+
+      // Animação de Scroll (Intersection Observer)
+      const observerOptions = {
+        root: null,
+        rootMargin: "0px",
+        threshold: 0.1,
+      };
+
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target); // Anima apenas uma vez
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll(".fade-in").forEach((element) => {
+        observer.observe(element);
+      });
+    </script>
+  </body>
+</html>
